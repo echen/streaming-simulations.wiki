@@ -2,7 +2,7 @@ Each Bloom filter is of size 4096 bits (i.e., its array has a width of 4096 slot
 
 [![Simulated FP Rate](https://dl.dropbox.com/u/10506/blog/streaming-simulations/bf_simulated_fp_rate.png)](https://dl.dropbox.com/u/10506/blog/streaming-simulations/bf_simulated_fp_rate.png)
 
-As expected, more hashes are better when the cardinality is small, but they saturate the Bloom filter more quickly, so their advantage quickly dies off. Here's a zoomed in graph:
+As expected, more hashes are better when the cardinality is small, but they saturate the Bloom filter more quickly, so their advantage soon dies off. Here's a zoomed in graph:
 
 [![Zoomed](https://dl.dropbox.com/u/10506/blog/streaming-simulations/bf_fp_rate_zoomed.png)](https://dl.dropbox.com/u/10506/blog/streaming-simulations/bf_fp_rate_zoomed.png)
 
