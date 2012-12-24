@@ -1,5 +1,7 @@
 ## Membership Testing
-* [[False positive rate of a Bloom filter]]
+* [[Membership Testing False Positive Rate: Bloom Filter]]
+* [[Membership Testing False Positive Rate: Count Min Sketch]]
+* [[Membership Testing: Bloom Filter vs. Count Min Sketch vs. HyperLogLog]]
 
 ## Cardinality Estimation
 * [[Cardinality Estimation: Bloom Filter vs. HyperLogLog]]
