@@ -13,9 +13,9 @@ The false positive rate for checking set containment of an element `x` is:
 
     P(false positive)
       = P(some element e, with rho(e) >= rho(x), was hashed into the same bucket as x)
-      = SUM_k P[rho(x) = k] * P(some element e, with rho(e) >= k, was hashed into the same bucket as x)
-      = SUM_k P[rho(x) = k] * [1 - P(no element e, with rho(e) >= k, was hashed into the same bucket as x)]
-      = SUM_k P[rho(x) = k] * [1 - {1 - P(e has rho(e) >= k and e was hashed into the same bucket as x)}^n]
+      = SUM_k P[rho(x) = k] * P(some element e, with rho(e) >= k, was hashed into the same bucket as x | rho(x) = k)
+      = SUM_k P[rho(x) = k] * [1 - P(no element e, with rho(e) >= k, was hashed into the same bucket as x | rho(x) = k)]
+      = SUM_k P[rho(x) = k] * [1 - {1 - P(e has rho(e) >= k and e was hashed into the same bucket as x | rho(x) = k)}^n]
 
 Now
 
