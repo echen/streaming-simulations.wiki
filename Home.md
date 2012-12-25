@@ -7,3 +7,4 @@
 ## Cardinality Estimation
 * [[Cardinality Estimation: Bloom Filter vs. HyperLogLog]]
 * [[How the accuracy of a Bloom filter for cardinality estimation depends on its density]]
+* [[How the accuracy of HyperLogLog depends on its size]]
