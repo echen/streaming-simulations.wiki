@@ -1,3 +1,7 @@
+Here's a plot of the false positive rate of HyperLogLog on simulated data (in blue), with the expected false positive rate overlaid in black:
+
+[![False Positive Rate](https://dl.dropbox.com/u/10506/blog/streaming-simulations/hll_fp_rate.png)](https://dl.dropbox.com/u/10506/blog/streaming-simulations/hll_fp_rate.png)
+
 ### False Positive Rate
 
 Let `b` be the number of binary address bits used to map elements to buckets, so that `B = 2^b` is the number of buckets, and let `n` be the number of distinct elements inserted into the HyperLogLog so far. Given a new element `x`, we compute a hash `h(x)`, use the first `b` bits of `h(x)` to map `x` into a bucket, and let `rho(x)` be the position of the first "1" in the binary representation of the remaining bits of `h(x)`. 
