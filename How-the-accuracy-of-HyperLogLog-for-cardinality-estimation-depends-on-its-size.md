@@ -2,18 +2,18 @@
 
 Here's the performance of four HyperLogLogs of different sizes, on a single run:
 
-[![HyperLogLog Cardinality Estimation](https://dl.dropbox.com/u/10506/blog/streaming-simulations/hyperloglog-cardinality-estimation.png)](https://dl.dropbox.com/u/10506/blog/streaming-simulations/hyperloglog-cardinality-estimation.png)
+![HyperLogLog Cardinality Estimation](https://imgur.com/Sfc1mYF.png)
 
 Here's the same data, but plotting the absolute value of the relative error:
 
-[![HyperLogLog Cardinality Estimation, Absolute Value](https://dl.dropbox.com/u/10506/blog/streaming-simulations/hyperloglog-cardinality-estimation-absolute.png)](https://dl.dropbox.com/u/10506/blog/streaming-simulations/hyperloglog-cardinality-estimation-absolute.png)
+![HyperLogLog Cardinality Estimation, Absolute Value](https://imgur.com/EtfUTPL.png)
 
 # Aggregating over Multiple Runs
 
 Here we run each size for 100 trials, and take the median absolute error:
 
-[![HyperLogLog Median Absolute Error](https://dl.dropbox.com/u/10506/blog/streaming-simulations/hyperloglog_median_abs_error.png)](https://dl.dropbox.com/u/10506/blog/streaming-simulations/hyperloglog_median_abs_error.png)
+![HyperLogLog Median Absolute Error](https://imgur.com/N0FV19N.png)
 
 Here we run each size for 100 trials, and plug the median estimate into the error function:
 
-[![HyperLogLog Median Estimate](https://dl.dropbox.com/u/10506/blog/streaming-simulations/hyperloglog_median_estimate.png)](https://dl.dropbox.com/u/10506/blog/streaming-simulations/hyperloglog_median_estimate.png)
+![HyperLogLog Median Estimate](https://imgur.com/BuV2LMo.png)
