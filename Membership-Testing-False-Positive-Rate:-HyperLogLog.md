@@ -1,6 +1,6 @@
 Here's a plot of the false positive rate of HyperLogLog on simulated data (in blue), with the expected false positive rate overlaid (in black):
 
-![False Positive Rate](https://imgur.com/TEh3ASh)
+![False Positive Rate](https://imgur.com/TEh3ASh.png)
 
 ### False Positive Rate
 
